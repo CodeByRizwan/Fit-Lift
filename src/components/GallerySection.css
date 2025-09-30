@@ -1,0 +1,33 @@
+/* Gallery Section Styles */
+.gallery-section {
+  background: #111;
+  color: #FFD700;
+  min-height: 100vh;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.gallery-section h2 {
+  font-family: 'Montserrat', 'Bebas Neue', Arial, sans-serif;
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.gallery-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.gallery-list img {
+  max-width: 320px;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(255,215,0,0.10);
+  margin-bottom: 1rem;
+}

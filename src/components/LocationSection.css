@@ -1,0 +1,43 @@
+/* Location Section Styles */
+.location-section {
+  background: #111;
+  color: #FFD700;
+  min-height: 100vh;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.location-section h2 {
+  font-family: 'Montserrat', 'Bebas Neue', Arial, sans-serif;
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.location-details {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #222;
+  border-radius: 16px;
+  padding: 2rem 1rem;
+  box-shadow: 0 4px 24px rgba(255,215,0,0.10);
+}
+
+.location-details p {
+  font-size: 1.1rem;
+  margin: 1rem 0;
+}
+
+.location-details a {
+  color: #FFD700;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.location-details iframe {
+  border-radius: 12px;
+  margin-top: 1rem;
+  border: none;
+}

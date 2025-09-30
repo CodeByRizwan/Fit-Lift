@@ -1,0 +1,53 @@
+/* Schedule Section Styles */
+.schedule-section {
+  background: #111;
+  color: #FFD700;
+  min-height: 100vh;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.schedule-section h2 {
+  font-family: 'Montserrat', 'Bebas Neue', Arial, sans-serif;
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.schedule-image-box {
+  width: 100vw;
+  max-width: 100vw;
+  overflow: hidden;
+  margin: 0 auto 1.5rem auto;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.schedule-image {
+  width: 100vw;
+  max-width: 100vw;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 0;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 24px rgba(255,215,0,0.10);
+}
+
+.schedule-section a {
+  color: #FFD700;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .schedule-image {
+    width: 100vw;
+    max-width: 100vw;
+    height: auto;
+  }
+}

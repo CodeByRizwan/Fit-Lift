@@ -1,0 +1,285 @@
+html, body {
+  overflow-x: hidden !important;
+  width: 100vw !important;
+  max-width: 100vw !important;
+  box-sizing: border-box !important;
+  position: relative;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #000 !important;
+  color: #fff;
+  padding: 1rem 1.5rem;
+  font-family: 'Montserrat', 'Bebas Neue', Arial, sans-serif;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid #FFD700;
+  min-height: 60px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.navbar-logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 2px solid #FFD700;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(255,215,0,0.10);
+}
+
+.navbar-logo .logo-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #FFD700;
+  text-shadow: 1px 2px 8px rgba(0,0,0,0.18);
+  font-family: 'Bebas Neue', 'Montserrat', Arial, sans-serif;
+  text-transform: uppercase;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.navbar-links li {
+  cursor: pointer;
+  font-size: 1rem;
+  position: relative;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: color 0.2s;
+  padding-bottom: 2px;
+  text-transform: uppercase;
+}
+
+.navbar-links li .active,
+.navbar-links li a.active {
+  color: #FFD700;
+  border-bottom: 2px solid #FFD700;
+  border-radius: 2px;
+}
+
+.navbar-links li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s;
+  padding: 0.2rem 0.5rem;
+}
+
+.navbar-links li a:hover {
+  color: #FFD700;
+}
+
+.navbar-cta {
+  background: linear-gradient(90deg, #FFD700 80%, #E6C200 100%);
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  padding: 0.7rem 1.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-left: 1rem;
+  font-size: 1rem;
+}
+
+.navbar-cta:hover {
+  background: #E6C200;
+}
+
+/* Hamburger menu icon for mobile */
+.navbar-menu {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  html, body {
+    overflow-x: hidden !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    box-sizing: border-box !important;
+    position: relative;
+  }
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0.7rem 0.5rem 0 0.5rem;
+    min-height: 200px;
+    width: 100vw;
+    min-width: 100vw;
+    box-sizing: border-box;
+    max-width: 100vw;
+    overflow-x: hidden;
+    top: 0;
+    border-bottom: none;
+    background: #000 !important;
+    margin-bottom: 0px !important;
+    padding-bottom: 0 !important;
+  }
+  .navbar-logo {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    width: 100vw;
+    margin-bottom: 0.5rem;
+  }
+  .navbar-logo img {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 0.2rem;
+  }
+  .navbar-logo .logo-text {
+    font-size: 1.3rem;
+    text-align: center;
+    margin-bottom: 0.2rem;
+  }
+  .navbar-actions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    width: 100vw;
+    margin-bottom: 0.2rem;
+  }
+  .navbar-cta {
+    width: 60vw;
+    min-width: 60vw;
+    max-width: 60vw;
+    padding: 0.7rem 0.7rem;
+    font-size: 1rem;
+    margin-left: 0;
+    margin-top: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    border-radius: 25px;
+    text-align: center;
+  }
+  .navbar-menu {
+    display: block;
+    background: none;
+    border: none;
+    color: #FFD700;
+    font-size: 2rem;
+    cursor: pointer;
+    margin-left: 0;
+    margin-top: 0;
+  }
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    gap: 0.7rem;
+    width: 100vw;
+    min-width: 100vw;
+    margin-top: 0.5rem;
+    background: #111;
+    position: fixed;
+    top: 135px;
+    left: 0;
+    height: calc(100vh - 100px);
+    padding-top: 1.5rem;
+    overflow-y: auto;
+    z-index: 2000;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+    padding: 1.5rem 0;
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+  .navbar-links.active {
+    display: flex;
+  }
+  /* Remove white space between hero section and navbar */
+  .home-section {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+  /* Improve content placement for mobile screens */
+  .about-section,
+  .trainers-section,
+  .contact-section,
+  .membership-section,
+  .schedule-section,
+  .gallery-section,
+  .location-section {
+    padding: 1.5rem 1rem 2.5rem 1rem;
+    /* margin-top: 1.2rem; */
+    min-height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+  }
+  .trainers-section,
+  .membership-section,
+  .schedule-section,
+  .gallery-section,
+  .location-section {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    background: #000;
+    min-height: 100vh;
+    box-sizing: border-box;
+  }
+  .hero-section,
+  .trainers-section {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    overflow-x: hidden !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+}
+
+.trainers-section,
+.membership-section,
+.schedule-section,
+.gallery-section,
+.location-section,
+.trainers-info-box,
+.personal-trainer-fees-box,
+.trainer-fee-card,
+.personal-trainer-fees-list,
+.schedule-image-box,
+.schedule-image,
+.location-details,
+.location-section,
+.gallery-section {
+  width: 100vw !important;
+  max-width: 100vw !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  overflow-x: hidden !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+* {
+  box-sizing: border-box !important;
+}

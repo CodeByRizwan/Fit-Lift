@@ -1,0 +1,182 @@
+/* Trainers Page Styles */
+.trainers-section {
+  background: #111;
+  color: #FFD700;
+  padding: 0;
+  min-height: 100vh;
+  display: block;
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+.trainers-section h2 {
+  font-family: 'Montserrat', 'Bebas Neue', Arial, sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.trainers-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 2rem;
+}
+
+.trainer-card {
+  background: #222;
+  color: #FFD700;
+  border-radius: 20px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 3px solid #FFD700;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.trainer-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(178,34,34,0.12);
+}
+
+.trainer-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  border: 4px solid #FFD700;
+  margin-bottom: 1rem;
+}
+
+.trainer-card h3 {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 1.3rem;
+  margin: 0.5rem 0 0.2rem 0;
+  color: #FFD700;
+}
+
+.trainer-card p {
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 1rem;
+  margin: 0;
+  color: #fff;
+  opacity: 0.85;
+}
+
+.trainers-info-box {
+  width: 100vw;
+  max-width: 100vw;
+  margin: 0 auto 1.5rem auto;
+  background: #181818;
+  color: #FFD700;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+  border: 2px solid #FFD700;
+  box-sizing: border-box;
+  padding: 2rem 1.2rem;
+  text-align: center;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+.trainers-heading {
+  text-align: center;
+  width: 100%;
+  font-size: 2rem;
+  color: #FFD700;
+  font-family: 'Bebas Neue', 'Montserrat', Arial, sans-serif;
+  font-weight: bold;
+  margin: 2rem 0 1.2rem 0;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  overflow-x: hidden;
+}
+
+/* Prevent horizontal scrolling */
+html, body {
+  overflow-x: hidden;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+/* Responsive styles for TrainersSection */
+@media (max-width: 900px) {
+  .trainers-section {
+    min-height: 100vh;
+    padding: 0;
+    display: block;
+  }
+  .trainers-list {
+    padding: 2rem 1rem;
+  }
+  .trainer-card {
+    width: 90vw;
+    max-width: 320px;
+    padding: 1.5rem 1rem 1rem 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  html, body {
+    overflow-x: hidden !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    position: relative;
+  }
+  .trainers-section,
+  .trainers-info-box,
+  .trainers-heading {
+    max-width: 100vw !important;
+    width: 100vw !important;
+    overflow-x: hidden !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+  * {
+    box-sizing: border-box !important;
+  }
+  .trainers-section {
+    min-height: 100vh;
+    padding: 0;
+    display: block;
+  }
+  .trainers-list {
+    padding: 1.5rem 0.5rem;
+  }
+  .trainer-card {
+    width: 98vw;
+    max-width: 98vw;
+    padding: 1rem 0.5rem 0.8rem 0.5rem;
+  }
+  .trainer-photo {
+    width: 70px;
+    height: 70px;
+  }
+  .trainer-card h3 {
+    font-size: 1rem;
+  }
+  .trainer-card p {
+    font-size: 0.9rem;
+  }
+  .trainers-info-box {
+    font-size: 1rem;
+    padding: 1.2rem 0.7rem;
+    border-radius: 12px;
+  }
+  .trainers-heading {
+    font-size: 1.3rem;
+    margin: 1.2rem 0 0.7rem 0;
+  }
+}
